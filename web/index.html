@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wayout — what it costs to get out</title>
+<meta name="description" content="Before you buy a solana token, see what selling it back would cost you. measured from real fills and pool depth.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+</head>
+<body>
+<main class="shell">
+
+  <header class="top">
+    <a class="brand" href="./">
+      <span class="mark" aria-hidden="true">↩</span>
+      <span class="name">wayout</span>
+    </a>
+    <p class="tag">what it costs to get out</p>
+  </header>
+
+  <section class="ask" aria-label="check a token">
+    <form id="form" autocomplete="off">
+      <label class="sr" for="q">token address or symbol</label>
+      <input id="q" name="q" type="text" placeholder="token address or symbol, e.g. bonk" spellcheck="false" autocapitalize="off">
+      <button type="submit" id="go">check</button>
+    </form>
+    <div class="quick" id="quick">
+      <span class="qlabel">try</span>
+      <button class="chip" data-token="bonk">bonk</button>
+      <button class="chip" data-token="wif">wif</button>
+      <button class="chip" data-token="jup">jup</button>
+      <button class="chip" data-token="trump">trump</button>
+    </div>
+  </section>
+
+  <p class="note" id="note" hidden></p>
+
+  <section class="card" id="card" hidden>
+    <div class="head">
+      <img class="logo" id="logo" alt="" width="44" height="44">
+      <div class="id">
+        <h1 id="tname">—</h1>
+        <p class="sub"><span id="tsym">—</span> · <span id="tprice">—</span> · <span id="tholders">—</span> holders</p>
+      </div>
+      <span class="band" id="band">—</span>
+    </div>
+
+    <div class="verdict">
+      <p class="big"><span id="out">—</span></p>
+      <p class="vs" id="vsl">—</p>
+    </div>
+
+    <div class="bar" aria-hidden="true">
+      <div class="bar-in" id="barin"></div>
+      <div class="bar-cost" id="barcost"></div>
+    </div>
+
+    <div class="slider">
+      <div class="slabel"><span>order size</span><output id="amt">$500</output></div>
+      <input type="range" id="size" min="0" max="1000" value="500" step="1">
+      <div class="sends"><span id="smin">$50</span><span id="smax">—</span></div>
+    </div>
+
+    <div class="split">
+      <div class="seg"><span class="k">on the way in</span><span class="v" id="buyc">—</span></div>
+      <div class="seg"><span class="k">on the way out</span><span class="v" id="sellc">—</span></div>
+      <div class="seg"><span class="k">pool depth</span><span class="v" id="depth">—</span></div>
+      <div class="seg"><span class="k">pools</span><span class="v" id="pools">—</span></div>
+    </div>
+
+    <table class="scen" aria-label="cost by order size">
+      <thead><tr><th>if you put in</th><th>you get back</th><th class="r">cost</th></tr></thead>
+      <tbody id="scen"></tbody>
+    </table>
+
+    <ul class="flags" id="flags"></ul>
+
+    <details class="how">
+      <summary>how this number is made</summary>
+      <div class="howbody" id="howbody"></div>
+    </details>
+
+    <div class="share">
+      <button class="chip" id="copy">copy link</button>
+      <span class="copied" id="copied" hidden>copied</span>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>one question, one number. data from <a href="https://www.coingecko.com/en/api" rel="noreferrer">coingecko</a> onchain pools and trades. source on <a href="https://github.com/starchfyi/wayout" rel="noreferrer">github</a>.</p>
+    <p class="dim">this is not a price prediction and not a reason to buy anything. it is only what the order book says you would pay.</p>
+  </footer>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

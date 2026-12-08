@@ -1,0 +1,866 @@
+{
+ "built_at": 1796712978,
+ "built_at_iso": "2026-12-08T06:56:18Z",
+ "symbols": {
+  "$wif": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "6xee4yaxnarfmdh9kmqen9ugpwumscydy2mb5o31pump": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+  "bonk": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "jup": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "pengu": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "qbtc": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+  "trump": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+  "usdc": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "wif": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+ },
+ "tokens": {
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
+   "band": {
+    "line": "normal. the pool is deep enough for this order.",
+    "name": "fine"
+   },
+   "depth": {
+    "deepest_pool": "PENGU / SOL",
+    "deepest_pool_age_hours": 5310.9256609875,
+    "pools": 40,
+    "reserve_usd": 4405141.0,
+    "volume_24h_usd": 535739.76
+   },
+   "estimator": {
+    "fee": 0.014863,
+    "method": "blended",
+    "r2": null,
+    "samples": 78,
+    "slope_per_usd": 4.540149790791636e-07
+   },
+   "flags": [
+    {
+     "level": "note",
+     "text": "43% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "fee measured from 78 real fills, depth of the order modelled from pool reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.01509,
+    "in_usd": 500,
+    "lost_usd": 14.97,
+    "out_usd": 485.03,
+    "sell_cost": 0.015086,
+    "total_cost": 0.029949
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    2000.0,
+    4410.0,
+    10000.0,
+    44050.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.014908,
+     "in_usd": 100.0,
+     "lost_usd": 2.96,
+     "out_usd": 97.04,
+     "sell_cost": 0.014908,
+     "total_cost": 0.029594
+    },
+    {
+     "buy_cost": 0.01509,
+     "in_usd": 500.0,
+     "lost_usd": 14.97,
+     "out_usd": 485.03,
+     "sell_cost": 0.015086,
+     "total_cost": 0.029949
+    },
+    {
+     "buy_cost": 0.015771,
+     "in_usd": 2000.0,
+     "lost_usd": 62.56,
+     "out_usd": 1937.44,
+     "sell_cost": 0.015757,
+     "total_cost": 0.031279
+    },
+    {
+     "buy_cost": 0.016865,
+     "in_usd": 4410.0,
+     "lost_usd": 147.35,
+     "out_usd": 4262.65,
+     "sell_cost": 0.016831,
+     "total_cost": 0.033413
+    },
+    {
+     "buy_cost": 0.019403,
+     "in_usd": 10000.0,
+     "lost_usd": 383.43,
+     "out_usd": 9616.57,
+     "sell_cost": 0.019315,
+     "total_cost": 0.038343
+    },
+    {
+     "buy_cost": 0.034862,
+     "in_usd": 44050.0,
+     "lost_usd": 2988.18,
+     "out_usd": 41061.82,
+     "sell_cost": 0.034165,
+     "total_cost": 0.067836
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+    "decimals": 6,
+    "holders": 562235,
+    "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+    "name": "Pudgy Penguins",
+    "price_usd": 0.003390147421,
+    "symbol": "PENGU"
+   }
+  },
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
+   "band": {
+    "line": "there is no exit at this size. you are the liquidity.",
+    "name": "exit problem"
+   },
+   "depth": {
+    "deepest_pool": "QBTC / SOL",
+    "deepest_pool_age_hours": 38.14344023583333,
+    "pools": 3,
+    "reserve_usd": 15489.73,
+    "volume_24h_usd": 187341.47
+   },
+   "estimator": {
+    "fee": 0.009136,
+    "method": "measured",
+    "r2": 0.981,
+    "samples": 30,
+    "slope_per_usd": 0.00021073780203826657
+   },
+   "flags": [
+    {
+     "level": "note",
+     "text": "34% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "warn",
+     "text": "total pool reserve is $15k. a normal order moves it."
+    },
+    {
+     "level": "note",
+     "text": "30 real fills measured at this size range, r2 0.98."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.114505,
+    "in_usd": 500,
+    "lost_usd": 102.61,
+    "out_usd": 397.39,
+    "sell_cost": 0.102439,
+    "total_cost": 0.205214
+   },
+   "scenario_amounts": [
+    20.0,
+    100.0,
+    150.0,
+    500.0,
+    2000.0,
+    10000.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.01335,
+     "in_usd": 20.0,
+     "lost_usd": 0.53,
+     "out_usd": 19.47,
+     "sell_cost": 0.013294,
+     "total_cost": 0.026467
+    },
+    {
+     "buy_cost": 0.030209,
+     "in_usd": 100.0,
+     "lost_usd": 5.89,
+     "out_usd": 94.11,
+     "sell_cost": 0.029573,
+     "total_cost": 0.058889
+    },
+    {
+     "buy_cost": 0.040746,
+     "in_usd": 150.0,
+     "lost_usd": 11.79,
+     "out_usd": 138.21,
+     "sell_cost": 0.039458,
+     "total_cost": 0.078597
+    },
+    {
+     "buy_cost": 0.114505,
+     "in_usd": 500.0,
+     "lost_usd": 102.61,
+     "out_usd": 397.39,
+     "sell_cost": 0.102439,
+     "total_cost": 0.205214
+    },
+    {
+     "buy_cost": 0.430611,
+     "in_usd": 2000.0,
+     "lost_usd": 1144.91,
+     "out_usd": 855.09,
+     "sell_cost": 0.249119,
+     "total_cost": 0.572457
+    },
+    {
+     "buy_cost": 0.95,
+     "in_usd": 10000.0,
+     "lost_usd": 9557.25,
+     "out_usd": 442.75,
+     "sell_cost": 0.114505,
+     "total_cost": 0.955725
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+    "decimals": 6,
+    "holders": 1731,
+    "image": "https://assets.geckoterminal.com/uw5t6pvwr1xi0l9xmvq88aoyu0ty",
+    "name": "QUANTUM SAFE BITCOIN",
+    "price_usd": 4.656264286e-05,
+    "symbol": "QBTC"
+   }
+  },
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+   "band": {
+    "line": "normal. the pool is deep enough for this order.",
+    "name": "fine"
+   },
+   "depth": {
+    "deepest_pool": "TRUMP / USDC",
+    "deepest_pool_age_hours": 16536.038992985832,
+    "pools": 40,
+    "reserve_usd": 4607811.35,
+    "volume_24h_usd": 2258840.14
+   },
+   "estimator": {
+    "fee": 0.003,
+    "method": "blended",
+    "r2": 0.0,
+    "samples": 157,
+    "slope_per_usd": 4.34045547120204e-07
+   },
+   "flags": [
+    {
+     "level": "warn",
+     "text": "88% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "157 real fills sat inside the pool fee, so the fee tier is used and depth of the order is modelled from reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.00517,
+    "in_usd": 5000,
+    "lost_usd": 51.51,
+    "out_usd": 4948.49,
+    "sell_cost": 0.005159,
+    "total_cost": 0.010303
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    2000.0,
+    4610.0,
+    5000.0,
+    10000.0,
+    46080.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.003043,
+     "in_usd": 100.0,
+     "lost_usd": 0.61,
+     "out_usd": 99.39,
+     "sell_cost": 0.003043,
+     "total_cost": 0.006077
+    },
+    {
+     "buy_cost": 0.003217,
+     "in_usd": 500.0,
+     "lost_usd": 3.21,
+     "out_usd": 496.79,
+     "sell_cost": 0.003216,
+     "total_cost": 0.006423
+    },
+    {
+     "buy_cost": 0.003868,
+     "in_usd": 2000.0,
+     "lost_usd": 15.44,
+     "out_usd": 1984.56,
+     "sell_cost": 0.003865,
+     "total_cost": 0.007718
+    },
+    {
+     "buy_cost": 0.005001,
+     "in_usd": 4610.0,
+     "lost_usd": 45.95,
+     "out_usd": 4564.05,
+     "sell_cost": 0.004991,
+     "total_cost": 0.009967
+    },
+    {
+     "buy_cost": 0.00517,
+     "in_usd": 5000.0,
+     "lost_usd": 51.51,
+     "out_usd": 4948.49,
+     "sell_cost": 0.005159,
+     "total_cost": 0.010303
+    },
+    {
+     "buy_cost": 0.00734,
+     "in_usd": 10000.0,
+     "lost_usd": 145.95,
+     "out_usd": 9854.05,
+     "sell_cost": 0.007309,
+     "total_cost": 0.014595
+    },
+    {
+     "buy_cost": 0.023001,
+     "in_usd": 46080.0,
+     "lost_usd": 2074.67,
+     "out_usd": 44005.33,
+     "sell_cost": 0.022541,
+     "total_cost": 0.045023
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "decimals": 6,
+    "holders": 694180,
+    "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+    "name": "OFFICIAL TRUMP",
+    "price_usd": 0.761784285,
+    "symbol": "TRUMP"
+   }
+  },
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+   "band": {
+    "line": "normal. the pool is deep enough for this order.",
+    "name": "fine"
+   },
+   "depth": {
+    "deepest_pool": "Bonk / SOL",
+    "deepest_pool_age_hours": 5310.937321115,
+    "pools": 40,
+    "reserve_usd": 782573.6,
+    "volume_24h_usd": 875569.72
+   },
+   "estimator": {
+    "fee": 0.003,
+    "method": "blended",
+    "r2": 0.0,
+    "samples": 121,
+    "slope_per_usd": 2.5556701579390457e-06
+   },
+   "flags": [
+    {
+     "level": "note",
+     "text": "41% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "121 real fills sat inside the pool fee, so the fee tier is used and depth of the order is modelled from reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.008111,
+    "in_usd": 2000,
+    "lost_usd": 32.23,
+    "out_usd": 1967.77,
+    "sell_cost": 0.00807,
+    "total_cost": 0.016116
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    780.0,
+    2000.0,
+    7830.0,
+    10000.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.003256,
+     "in_usd": 100.0,
+     "lost_usd": 0.65,
+     "out_usd": 99.35,
+     "sell_cost": 0.003255,
+     "total_cost": 0.0065
+    },
+    {
+     "buy_cost": 0.004278,
+     "in_usd": 500.0,
+     "lost_usd": 4.27,
+     "out_usd": 495.73,
+     "sell_cost": 0.004272,
+     "total_cost": 0.008532
+    },
+    {
+     "buy_cost": 0.004993,
+     "in_usd": 780.0,
+     "lost_usd": 7.76,
+     "out_usd": 772.24,
+     "sell_cost": 0.004983,
+     "total_cost": 0.009952
+    },
+    {
+     "buy_cost": 0.008111,
+     "in_usd": 2000.0,
+     "lost_usd": 32.23,
+     "out_usd": 1967.77,
+     "sell_cost": 0.00807,
+     "total_cost": 0.016116
+    },
+    {
+     "buy_cost": 0.023011,
+     "in_usd": 7830.0,
+     "lost_usd": 352.68,
+     "out_usd": 7477.32,
+     "sell_cost": 0.02255,
+     "total_cost": 0.045042
+    },
+    {
+     "buy_cost": 0.028557,
+     "in_usd": 10000.0,
+     "lost_usd": 555.89,
+     "out_usd": 9444.11,
+     "sell_cost": 0.027827,
+     "total_cost": 0.055589
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "decimals": 5,
+    "holders": 1015276,
+    "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+    "name": "Bonk",
+    "price_usd": 1.94769974e-06,
+    "symbol": "Bonk"
+   }
+  },
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+   "band": {
+    "line": "a rounding error. you can move this size without being punished.",
+    "name": "cheap"
+   },
+   "depth": {
+    "deepest_pool": "$WIF / SOL",
+    "deepest_pool_age_hours": 26722.770656023607,
+    "pools": 40,
+    "reserve_usd": 3665371.16,
+    "volume_24h_usd": 408970.46
+   },
+   "estimator": {
+    "fee": 0.003,
+    "method": "blended",
+    "r2": 0.0,
+    "samples": 102,
+    "slope_per_usd": 5.456473342105642e-07
+   },
+   "flags": [
+    {
+     "level": "note",
+     "text": "45% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "102 real fills sat inside the pool fee, so the fee tier is used and depth of the order is modelled from reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.004091,
+    "in_usd": 2000,
+    "lost_usd": 16.32,
+    "out_usd": 1983.68,
+    "sell_cost": 0.004087,
+    "total_cost": 0.008161
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    2000.0,
+    3670.0,
+    10000.0,
+    36650.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.003055,
+     "in_usd": 100.0,
+     "lost_usd": 0.61,
+     "out_usd": 99.39,
+     "sell_cost": 0.003054,
+     "total_cost": 0.0061
+    },
+    {
+     "buy_cost": 0.003273,
+     "in_usd": 500.0,
+     "lost_usd": 3.27,
+     "out_usd": 496.73,
+     "sell_cost": 0.003272,
+     "total_cost": 0.006534
+    },
+    {
+     "buy_cost": 0.004091,
+     "in_usd": 2000.0,
+     "lost_usd": 16.32,
+     "out_usd": 1983.68,
+     "sell_cost": 0.004087,
+     "total_cost": 0.008161
+    },
+    {
+     "buy_cost": 0.005003,
+     "in_usd": 3670.0,
+     "lost_usd": 36.59,
+     "out_usd": 3633.41,
+     "sell_cost": 0.004993,
+     "total_cost": 0.00997
+    },
+    {
+     "buy_cost": 0.008456,
+     "in_usd": 10000.0,
+     "lost_usd": 167.96,
+     "out_usd": 9832.04,
+     "sell_cost": 0.00841,
+     "total_cost": 0.016796
+    },
+    {
+     "buy_cost": 0.022998,
+     "in_usd": 36650.0,
+     "lost_usd": 1649.9,
+     "out_usd": 35000.1,
+     "sell_cost": 0.022538,
+     "total_cost": 0.045018
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "decimals": 6,
+    "holders": 264977,
+    "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+    "name": "dogwifhat",
+    "price_usd": 0.125123932,
+    "symbol": "$WIF"
+   }
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "band": {
+    "line": "a rounding error. you can move this size without being punished.",
+    "name": "cheap"
+   },
+   "depth": {
+    "deepest_pool": "MONERO / USDC",
+    "deepest_pool_age_hours": 73.13232843027778,
+    "pools": 40,
+    "reserve_usd": 88969979832.46,
+    "volume_24h_usd": 105735534.31
+   },
+   "estimator": {
+    "fee": 0.003,
+    "method": "blended",
+    "r2": null,
+    "samples": 19,
+    "slope_per_usd": 2.247949256329216e-11
+   },
+   "flags": [
+    {
+     "level": "warn",
+     "text": "mint authority is still live. the supply is whatever the key says it is."
+    },
+    {
+     "level": "warn",
+     "text": "freeze authority is live. your wallet can be frozen."
+    },
+    {
+     "level": "note",
+     "text": "42% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "19 real fills sat inside the pool fee, so the fee tier is used and depth of the order is modelled from reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.003,
+    "in_usd": 10000,
+    "lost_usd": 59.91,
+    "out_usd": 9940.09,
+    "sell_cost": 0.003,
+    "total_cost": 0.005991
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    2000.0,
+    10000.0,
+    88969980.0,
+    889699800.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.003,
+     "in_usd": 100.0,
+     "lost_usd": 0.6,
+     "out_usd": 99.4,
+     "sell_cost": 0.003,
+     "total_cost": 0.005991
+    },
+    {
+     "buy_cost": 0.003,
+     "in_usd": 500.0,
+     "lost_usd": 3.0,
+     "out_usd": 497.0,
+     "sell_cost": 0.003,
+     "total_cost": 0.005991
+    },
+    {
+     "buy_cost": 0.003,
+     "in_usd": 2000.0,
+     "lost_usd": 11.98,
+     "out_usd": 1988.02,
+     "sell_cost": 0.003,
+     "total_cost": 0.005991
+    },
+    {
+     "buy_cost": 0.003,
+     "in_usd": 10000.0,
+     "lost_usd": 59.91,
+     "out_usd": 9940.09,
+     "sell_cost": 0.003,
+     "total_cost": 0.005991
+    },
+    {
+     "buy_cost": 0.005,
+     "in_usd": 88969980.0,
+     "lost_usd": 886590.3,
+     "out_usd": 88083389.7,
+     "sell_cost": 0.00499,
+     "total_cost": 0.009965
+    },
+    {
+     "buy_cost": 0.023,
+     "in_usd": 889699800.0,
+     "lost_usd": 40055690.79,
+     "out_usd": 849644109.21,
+     "sell_cost": 0.02254,
+     "total_cost": 0.045022
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "decimals": 6,
+    "holders": 9682411,
+    "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+    "name": "USD Coin",
+    "price_usd": 0.9984558218418907,
+    "symbol": "USDC"
+   }
+  },
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+   "band": {
+    "line": "normal. the pool is deep enough for this order.",
+    "name": "fine"
+   },
+   "depth": {
+    "deepest_pool": "JUP / SOL",
+    "deepest_pool_age_hours": 23859.743157704444,
+    "pools": 40,
+    "reserve_usd": 3402104.38,
+    "volume_24h_usd": 3413298.94
+   },
+   "estimator": {
+    "fee": 0.003,
+    "method": "blended",
+    "r2": 0.0,
+    "samples": 226,
+    "slope_per_usd": 5.878714403399787e-07
+   },
+   "flags": [
+    {
+     "level": "warn",
+     "text": "65% of supply sits in the top 10 wallets."
+    },
+    {
+     "level": "note",
+     "text": "226 real fills sat inside the pool fee, so the fee tier is used and depth of the order is modelled from reserves."
+    }
+   ],
+   "generated_at": "2026-12-08T06:56:18+00:00",
+   "ok": true,
+   "quote": {
+    "buy_cost": 0.005939,
+    "in_usd": 5000,
+    "lost_usd": 59.13,
+    "out_usd": 4940.87,
+    "sell_cost": 0.005922,
+    "total_cost": 0.011826
+   },
+   "scenario_amounts": [
+    100.0,
+    500.0,
+    2000.0,
+    3400.0,
+    5000.0,
+    10000.0,
+    34020.0
+   ],
+   "scenarios": [
+    {
+     "buy_cost": 0.003059,
+     "in_usd": 100.0,
+     "lost_usd": 0.61,
+     "out_usd": 99.39,
+     "sell_cost": 0.003059,
+     "total_cost": 0.006108
+    },
+    {
+     "buy_cost": 0.003294,
+     "in_usd": 500.0,
+     "lost_usd": 3.29,
+     "out_usd": 496.71,
+     "sell_cost": 0.003293,
+     "total_cost": 0.006576
+    },
+    {
+     "buy_cost": 0.004176,
+     "in_usd": 2000.0,
+     "lost_usd": 16.66,
+     "out_usd": 1983.34,
+     "sell_cost": 0.004171,
+     "total_cost": 0.008329
+    },
+    {
+     "buy_cost": 0.004999,
+     "in_usd": 3400.0,
+     "lost_usd": 33.87,
+     "out_usd": 3366.13,
+     "sell_cost": 0.004989,
+     "total_cost": 0.009963
+    },
+    {
+     "buy_cost": 0.005939,
+     "in_usd": 5000.0,
+     "lost_usd": 59.13,
+     "out_usd": 4940.87,
+     "sell_cost": 0.005922,
+     "total_cost": 0.011826
+    },
+    {
+     "buy_cost": 0.008879,
+     "in_usd": 10000.0,
+     "lost_usd": 176.27,
+     "out_usd": 9823.73,
+     "sell_cost": 0.008827,
+     "total_cost": 0.017627
+    },
+    {
+     "buy_cost": 0.022999,
+     "in_usd": 34020.0,
+     "lost_usd": 1531.59,
+     "out_usd": 32488.41,
+     "sell_cost": 0.022539,
+     "total_cost": 0.04502
+    }
+   ],
+   "sources": {
+    "api": "pro",
+    "built_at": 1796712978,
+    "endpoints": [
+     "onchain/networks/solana/tokens/{address}/info",
+     "onchain/networks/solana/tokens/{address}/pools",
+     "onchain/networks/solana/pools/{pool}/trades"
+    ],
+    "quote_age_seconds": 0
+   },
+   "token": {
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "decimals": 6,
+    "holders": 824841,
+    "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+    "name": "Jupiter",
+    "price_usd": 0.2029968347,
+    "symbol": "JUP"
+   }
+  }
+ }
+}

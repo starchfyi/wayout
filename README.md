@@ -6,6 +6,9 @@ Most tools answer a different, easier question: how much slippage does the buy
 cost. That number is useless on a small pool, because the sell is the expensive
 half. `wayout` prices the whole round trip and puts it in one line.
 
+live at **[starch.fyi/wayout](https://starch.fyi/wayout/)** · 60s walkthrough
+**[demo.mp4](https://starch.fyi/wayout/demo.mp4)**
+
 ![bonk, a deep pool](docs/deep.png)
 
 ![a fresh pool where the answer is 20%](docs/thin.png)

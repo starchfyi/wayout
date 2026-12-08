@@ -33,16 +33,19 @@ def _line(report):
     else:
         out.append("  slippage   modelled from pool depth (%d usable fills)" % est["samples"])
     out.append("")
-    out.append("  in         $%.2f" % quote["in_usd"])
-    out.append("  out        $%.2f" % quote["out_usd"])
-    out.append("  cost       $%.2f  (%.1f%%)" % (quote["lost_usd"], quote["total_cost"] * 100))
+    out.append("  in         ${:,.2f}".format(quote["in_usd"]))
+    out.append("  out        ${:,.2f}".format(quote["out_usd"]))
+    out.append("  cost       ${:,.2f}  ({:.1f}%)".format(quote["lost_usd"], quote["total_cost"] * 100))
     out.append("  verdict    %s - %s" % (report["band"]["name"], report["band"]["line"]))
     out.append("")
     out.append("  size        out")
     for scenario in report["scenarios"]:
         side = "  <-- this order" if abs(scenario["in_usd"] - quote["in_usd"]) < 0.01 else ""
-        out.append("  $%-9.0f  $%-10.2f  %5.1f%%%s" % (
-            scenario["in_usd"], scenario["out_usd"], scenario["total_cost"] * 100, side,
+        out.append("  ${:<9s} ${:<11s} {:5.1f}%{}".format(
+            "{:,.0f}".format(scenario["in_usd"]),
+            "{:,.2f}".format(scenario["out_usd"]),
+            scenario["total_cost"] * 100,
+            side,
         ))
     out.append("")
     for flag in report["flags"]:
